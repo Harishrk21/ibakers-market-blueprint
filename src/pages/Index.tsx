@@ -301,6 +301,74 @@ const Index = () => {
         </div>
       </section>
 
+      {/* 2 Days Basic Baking Class – Announcement */}
+      <section className="py-12 md:py-20 relative" aria-labelledby="baking-class-heading">
+        <div className="container mx-auto px-4">
+          <div className="max-w-5xl mx-auto">
+            <div className="rounded-3xl overflow-hidden border border-white/20 bg-slate-900/50 backdrop-blur-sm shadow-2xl">
+              <div className="grid md:grid-cols-2 gap-0">
+                <div className="relative aspect-[4/5] md:aspect-auto md:min-h-[420px]">
+                  <img
+                    src="/baking_feb.png"
+                    alt="I BAKERS – 2 Days Basic Baking Class, February 14 & 15, Saturday & Sunday, at Rs 2999 only. Ayanavaram Chennai. Limited to 6 seats. Exclusive for Ladies. Hands-on practice, certificate provided."
+                    className="w-full h-full object-cover object-center"
+                  />
+                </div>
+                <div className="p-6 md:p-8 lg:p-10 flex flex-col justify-center">
+                  <h2 id="baking-class-heading" className="text-2xl md:text-3xl font-black mb-2 bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">
+                    I BAKERS
+                  </h2>
+                  <h3 className="text-xl md:text-2xl font-bold text-white mb-4">
+                    2 Days Basic Baking Class
+                  </h3>
+                  <div className="space-y-2 mb-4">
+                    <p className="text-rose-700 font-semibold bg-rose-100 dark:bg-rose-900/30 dark:text-rose-200 inline-block px-3 py-1 rounded">
+                      February 14 & 15 · Saturday & Sunday
+                    </p>
+                    <p className="text-rose-700 font-semibold bg-rose-100 dark:bg-rose-900/30 dark:text-rose-200 inline-block px-3 py-1 rounded">
+                      At Rs 2,999 only
+                    </p>
+                  </div>
+                  <ul className="space-y-2 text-slate-300 text-sm md:text-base mb-6">
+                    <li><strong className="text-white">Timing:</strong> 11 AM to 4 PM</li>
+                    <li><strong className="text-white">Venue:</strong> Ayanavaram, Chennai</li>
+                    <li><strong className="text-white">Seats:</strong> Limited to 6 only</li>
+                    <li><strong className="text-white">Exclusive for Ladies</strong></li>
+                    <li>Hands-on practice</li>
+                    <li>Certificate provided</li>
+                    <li>After-class support</li>
+                  </ul>
+                  <p className="text-pink-400 font-semibold mb-2">Hurry for yours!</p>
+                  <p className="text-slate-400 text-sm mb-6">Beginners friendly!</p>
+                  <div className="flex flex-wrap gap-3">
+                    <Button
+                      size="lg"
+                      className="bg-[#25D366] hover:bg-[#20BA5A] text-white"
+                      onClick={() => window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent("Hi! I'm interested in the 2 Days Basic Baking Class (Feb 14 & 15). Please share details and how to register.")}`, "_blank")}
+                      aria-label="Contact for baking class via WhatsApp"
+                    >
+                      <MessageCircle className="w-5 h-5 mr-2" />
+                      DM at 8825471551
+                    </Button>
+                    <Button
+                      size="lg"
+                      variant="outline"
+                      className="border-white/30 text-white hover:bg-white/10"
+                      asChild
+                    >
+                      <Link to="/masterclasses">View Masterclasses</Link>
+                    </Button>
+                  </div>
+                  <p className="text-slate-500 text-sm mt-4">
+                    Follow us @i__bakers · Visit www.ibakers.in
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Categories Section */}
       <section className="py-20 md:py-32 relative">
         <div className="container mx-auto px-4">
