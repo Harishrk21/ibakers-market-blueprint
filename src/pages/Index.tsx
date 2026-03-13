@@ -301,51 +301,61 @@ const Index = () => {
         </div>
       </section>
 
-      {/* 2 Days Basic Baking Class – Announcement */}
-      <section className="py-12 md:py-20 relative" aria-labelledby="baking-class-heading">
+      {/* Brownie Masterclass Syllabus – Announcement */}
+      <section className="py-12 md:py-20 relative" aria-labelledby="brownie-class-heading">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
             <div className="rounded-3xl overflow-hidden border border-white/20 bg-slate-900/50 backdrop-blur-sm shadow-2xl">
               <div className="grid md:grid-cols-2 gap-0">
                 <div className="relative aspect-[4/5] md:aspect-auto md:min-h-[420px]">
                   <img
-                    src="/baking_feb.png"
-                    alt="I BAKERS – 2 Days Basic Baking Class, February 14 & 15, Saturday & Sunday, at Rs 2999 only. Ayanavaram Chennai. Limited to 6 seats. Exclusive for Ladies. Hands-on practice, certificate provided."
+                    src="/march22poster.jpeg"
+                    alt="Brownie Masterclass Syllabus"
                     className="w-full h-full object-cover object-center"
                   />
                 </div>
                 <div className="p-6 md:p-8 lg:p-10 flex flex-col justify-center">
-                  <h2 id="baking-class-heading" className="text-2xl md:text-3xl font-black mb-2 bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">
+                  <h2 id="brownie-class-heading" className="text-2xl md:text-3xl font-black mb-2 bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">
                     I BAKERS
                   </h2>
                   <h3 className="text-xl md:text-2xl font-bold text-white mb-4">
-                    2 Days Basic Baking Class
+                    Brownie Masterclass
                   </h3>
                   <div className="space-y-2 mb-4">
                     <p className="text-rose-700 font-semibold bg-rose-100 dark:bg-rose-900/30 dark:text-rose-200 inline-block px-3 py-1 rounded">
-                      February 14 & 15 · Saturday & Sunday
-                    </p>
-                    <p className="text-rose-700 font-semibold bg-rose-100 dark:bg-rose-900/30 dark:text-rose-200 inline-block px-3 py-1 rounded">
-                      At Rs 2,999 only
+                      Registration Fees: 1999
                     </p>
                   </div>
-                  <ul className="space-y-2 text-slate-300 text-sm md:text-base mb-6">
-                    <li><strong className="text-white">Timing:</strong> 11 AM to 4 PM</li>
-                    <li><strong className="text-white">Venue:</strong> Ayanavaram, Chennai</li>
-                    <li><strong className="text-white">Seats:</strong> Limited to 6 only</li>
-                    <li><strong className="text-white">Exclusive for Ladies</strong></li>
-                    <li>Hands-on practice</li>
-                    <li>Certificate provided</li>
-                    <li>After-class support</li>
-                  </ul>
-                  <p className="text-pink-400 font-semibold mb-2">Hurry for yours!</p>
-                  <p className="text-slate-400 text-sm mb-6">Beginners friendly!</p>
+                  <div className="space-y-4 text-slate-300 text-sm md:text-base mb-6">
+                    <div>
+                      <strong className="text-white block mb-1">Class Highlights:</strong>
+                      <ul className="list-disc pl-5 space-y-1">
+                        <li>Hands-on training to create a variety of delicious brownies</li>
+                        <li>Expert tips & tricks for achieving perfect texture and flavor</li>
+                        <li>Gift hamper curation guide for assembling beautiful boxes</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <strong className="text-white block mb-1">Syllabus:</strong>
+                      <ul className="list-decimal pl-5 space-y-1">
+                        <li><strong className="text-white">Double Chocolate Brownie</strong></li>
+                        <li><strong className="text-white">Fudge Brownie</strong></li>
+                        <li><strong className="text-white">Assorted Brownies</strong></li>
+                        <li><strong className="text-white">Egg/Eggless Brownies</strong></li>
+                        <li><strong className="text-white">Brownie Bites</strong></li>
+                        <li><strong className="text-white">Rich Chocolate Sauce</strong></li>
+                        <li><strong className="text-white">Blondie</strong></li>
+                        <li><strong className="text-white">Sizzling Brownie Plate</strong></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p className="text-pink-400 font-semibold mb-6">Sign up now and become a brownie master!</p>
                   <div className="flex flex-wrap gap-3">
                     <Button
                       size="lg"
                       className="bg-[#25D366] hover:bg-[#20BA5A] text-white"
-                      onClick={() => window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent("Hi! I'm interested in the 2 Days Basic Baking Class (Feb 14 & 15). Please share details and how to register.")}`, "_blank")}
-                      aria-label="Contact for baking class via WhatsApp"
+                      onClick={() => window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent("Hi! I'm interested in the Brownie Masterclass. Please share details and how to register.")}`, "_blank")}
+                      aria-label="Contact for brownie class via WhatsApp"
                     >
                       <MessageCircle className="w-5 h-5 mr-2" />
                       DM at 8825471551
