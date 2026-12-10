@@ -10,7 +10,7 @@ import ProductCard from "@/components/ProductCard";
 import TestimonialCard from "@/components/TestimonialCard";
 import CategoryCard from "@/components/CategoryCard";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
-import { Award, Clock, Heart, MessageCircle, Star, Sparkles, Play } from "lucide-react";
+import { Award, Clock, Heart, MessageCircle, Star, Sparkles, Play, Trophy, ShieldCheck, ZoomIn } from "lucide-react";
 import { WHATSAPP_PHONE, WHATSAPP_MESSAGE } from "@/constants/whatsapp";
 import heroImage from "@/assets/hero-cake.jpg";
 import browniesImage from "@/assets/brownies.jpg";
@@ -379,6 +379,121 @@ const Index = () => {
           </div>
         </section>
 
+        {/* Recognition & Accreditation */}
+        <section className="py-16 md:py-28 relative" aria-labelledby="recognition-heading">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12 md:mb-16 space-y-4">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 backdrop-blur-sm border border-white/10">
+                <Trophy className="w-4 h-4 text-yellow-400" />
+                <span className="text-xs sm:text-sm">Awards & Accreditation</span>
+              </div>
+              <h2 id="recognition-heading" className="text-4xl md:text-5xl lg:text-6xl font-black">
+                Recognised for
+                <span className="bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent"> Excellence</span>
+              </h2>
+              <p className="text-lg md:text-xl text-slate-400 max-w-3xl mx-auto">
+                From a home kitchen in Chennai to an award-winning baking institute, I BAKERS is now honoured for business
+                excellence and authorised as an official vocational training centre.
+              </p>
+            </div>
+
+            <div className="max-w-6xl mx-auto space-y-8 md:space-y-10">
+              {/* Business Excellence Award */}
+              <div className="rounded-3xl overflow-hidden border border-white/20 bg-slate-900/50 backdrop-blur-sm shadow-2xl">
+                <div className="grid lg:grid-cols-5">
+                  <button
+                    type="button"
+                    onClick={() => setSelectedMedia({ type: 'image', src: '/recognition/business-excellence-award-2026.jpg', title: 'Business Excellence Awards – Edition 5, 2026', client: 'Ms. N. Ayisha Imrah, Founder – I BAKERS & Baking Institute' })}
+                    className="group relative lg:col-span-3 aspect-[3/2] overflow-hidden"
+                    aria-label="View Business Excellence Award photo"
+                  >
+                    <img
+                      src="/recognition/business-excellence-award-2026.jpg"
+                      alt="Ms. N. Ayisha Imrah, Founder of I BAKERS, receiving the Certificate of Excellence at the Business Excellence Awards 2026"
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors flex items-center justify-center">
+                      <ZoomIn className="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity" />
+                    </div>
+                  </button>
+                  <div className="lg:col-span-2 p-6 md:p-8 lg:p-10 flex flex-col justify-center">
+                    <Badge className="w-fit mb-4 bg-yellow-400/15 text-yellow-300 border border-yellow-400/30 hover:bg-yellow-400/20">
+                      <Award className="w-3.5 h-3.5 mr-1.5" /> Business Excellence Awards 2026
+                    </Badge>
+                    <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">Certificate of Excellence</h3>
+                    <p className="text-pink-300 font-semibold mb-4">Ms. N. Ayisha Imrah · Founder, I BAKERS & Baking Institute</p>
+                    <p className="text-slate-300 text-sm md:text-base leading-relaxed mb-5">
+                      Our founder was honoured at the <strong className="text-white">Business Excellence Awards – Edition 5, 2026</strong>,
+                      presented by <strong className="text-white">My Strength My Network Community (MSMNC)</strong>, for outstanding
+                      achievement, visionary leadership and inspiring contribution to entrepreneurship.
+                    </p>
+                    <ul className="space-y-2 text-sm text-slate-300">
+                      <li className="flex gap-2"><Star className="w-4 h-4 mt-0.5 shrink-0 fill-yellow-400 text-yellow-400" /> Certificate of Excellence & gold medal</li>
+                      <li className="flex gap-2"><Star className="w-4 h-4 mt-0.5 shrink-0 fill-yellow-400 text-yellow-400" /> Certificate of Participation – Grand Universe Book of Records</li>
+                      <li className="flex gap-2"><Star className="w-4 h-4 mt-0.5 shrink-0 fill-yellow-400 text-yellow-400" /> Celebrated on stage in Chennai, 2026</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              {/* CVESD Authorised Training Centre */}
+              <div className="rounded-3xl overflow-hidden border border-white/20 bg-slate-900/50 backdrop-blur-sm shadow-2xl">
+                <div className="p-6 md:p-8 lg:p-10 border-b border-white/10">
+                  <Badge className="w-fit mb-4 bg-emerald-400/15 text-emerald-300 border border-emerald-400/30 hover:bg-emerald-400/20">
+                    <ShieldCheck className="w-3.5 h-3.5 mr-1.5" /> Officially Authorised
+                  </Badge>
+                  <h3 className="text-2xl md:text-3xl font-bold text-white mb-3">
+                    Authorised Training Centre – CVESD
+                  </h3>
+                  <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-4xl">
+                    I BAKERS is an <strong className="text-white">Authorised Training Centre</strong> of the Vocational Training Programme of the{" "}
+                    <strong className="text-white">Council for Vocational Education and Skill Development (CVESD)</strong>, a non-profit
+                    organisation licensed by the Ministry of Corporate Affairs, Govt. of India, registered under the Ministry of MSME and
+                    ISO 9001:2015 certified. Learn baking with us and earn a recognised certificate that strengthens your career.
+                  </p>
+                  <dl className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
+                    {[
+                      { label: "Certificate No.", value: "TN/221026/1199" },
+                      { label: "Valid", value: "22 Oct 2026 – 21 Oct 2027" },
+                      { label: "Authorised Course", value: "CVHMT – Hotel Management & Tourism Education" },
+                      { label: "Centre", value: "Ayanavaram, Chennai – 600 023" },
+                    ].map((item) => (
+                      <div key={item.label} className="rounded-2xl bg-white/5 border border-white/10 p-3 md:p-4">
+                        <dt className="text-xs text-slate-400 mb-1">{item.label}</dt>
+                        <dd className="text-sm font-semibold text-white leading-snug">{item.value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+                <div className="grid md:grid-cols-2">
+                  {[
+                    { src: "/recognition/cvesd-authorised-training-centre.jpg", alt: "CVESD Authorised Training Centre certificate issued to I BAKERS, Chennai", title: "CVESD Authorised Training Centre Certificate", caption: "Certificate No. TN/221026/1199 · Dated 22.10.2026", fit: "object-contain bg-white" },
+                    { src: "/recognition/cvesd-certificate-handover.jpg", alt: "Ms. N. Ayisha Imrah receiving the CVESD Authorised Training Centre certificate", title: "Receiving the CVESD Accreditation", caption: "Ms. N. Ayisha Imrah, Founder – I BAKERS", fit: "object-cover" },
+                  ].map((img) => (
+                    <button
+                      key={img.src}
+                      type="button"
+                      onClick={() => setSelectedMedia({ type: 'image', src: img.src, title: img.title, client: img.caption })}
+                      className="group relative aspect-[4/3] overflow-hidden md:first:border-r border-white/10"
+                      aria-label={`View ${img.title}`}
+                    >
+                      <img src={img.src} alt={img.alt} loading="lazy" className={`w-full h-full ${img.fit} group-hover:scale-105 transition-transform duration-500`} />
+                      <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-4 text-left">
+                        <p className="text-white font-semibold text-sm">{img.title}</p>
+                        <p className="text-white/70 text-xs">{img.caption}</p>
+                      </div>
+                      <div className="absolute top-3 right-3 rounded-full bg-black/50 p-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <ZoomIn className="w-5 h-5 text-white" />
+                      </div>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Categories Section */}
         <section className="py-20 md:py-32 relative">
           <div className="container mx-auto px-4">
@@ -693,7 +808,7 @@ const Index = () => {
               {selectedMedia.type === 'image' ? (
                 <img
                   src={selectedMedia.src}
-                  alt="Customer creation"
+                  alt={selectedMedia.title || "Customer creation"}
                   className="w-full h-auto rounded-2xl"
                 />
               ) : (
